@@ -10,7 +10,7 @@ TAKEAWAYS = [
     ("neg", "Miss", "Q4 EPS USD 3.89, 3.5% below consensus; revenue of USD 12.1bn beat by 3.7% on construction and turf."),
     ("pos", "Reaction", "Shares rose 4.4% on 25 November (S&amp;P 500 &minus;0.3%): early orders outweighed the miss and the soft guide."),
     ("neg", "Guide", "Fiscal 2027 net income USD 4.5bn to 5.25bn, about 15% below prior consensus EPS at the midpoint."),
-    ("neu", "Valuation", "35.7x trailing earnings, 60% above the three-year average: the recovery is priced before it shows."),
+    ("neu", "Valuation", "29.4x forward earnings, 55% above the 2021 to 2026 average, after a 6% consensus EPS cut."),
 ]
 KPIS = [
     ("Q4 revenue", "USD 12.1bn", "+3.7% vs. consensus", "pos"),
@@ -30,11 +30,11 @@ C1_COMMENT = ("Large ag, the most profitable business, swings from a 15% sales d
               "in fiscal 2027, as small ag and construction slow after a strong year. Spring early orders finished up "
               "double digits and combine orders already match last year&rsquo;s programme: recovery starts where "
               "margins are highest.")
-BASE_CASE = ("We read 2026 as the trough of the large ag cycle and the fiscal 2027 guide as a conservative starting point: "
+BASE_CASE = ("We read 2026 as the large ag trough and the fiscal 2027 guide as a conservative starting point: "
              "underlying earnings rise once the pension charge and lost tariff refunds are set aside. The "
-             "investment case is intact, but at 35.7x trailing earnings the multiple already discounts the recovery, so we "
-             "see the near-term risk/reward as balanced. Upside needs EPS upgrades from orders. The next "
-             "tests are the close of the combine early order programme in December and the Q1 release in February.")
+             "investment case is intact, but at 29.4x forward earnings, 55% above its 2021 to 2026 average, the multiple "
+             "already discounts the recovery: we see the near-term risk/reward as balanced. Upside needs EPS upgrades from orders. Next tests: "
+             "the combine early order close in December and Q1 results in February.")
 UPSIDE = ("Combine orders closing up double digits in December; North American tractor orders keeping that pace into "
           "spring; a Brazil recovery in the second half; See &amp; Spray beyond one third of sprayer orders.")
 DOWNSIDE = ("Crop prices retreating while input costs squeeze farm margins; a slowdown in data centre construction "
@@ -61,14 +61,13 @@ A2 = ("Management guides fiscal 2027 net income at USD 4.5bn to 5.25bn, flat at 
       "14.5% margin, on North American large ag demand up 5% to 15%; Europe is seen flat to down 5%. Small ag and turf should be flat and construction flat to up 10%, with margins held back by growth "
       "investment. Labour talk contingencies will build working capital late in the year.")
 H_C2 = "Valuation: paying for the recovery up front"
-C2_TITLE = "DE: share price vs. trailing earnings and valuation"
-C2_SUB = ("Weekly, Nov 2023 to 25 Nov 2026 &middot; Trailing 12m diluted EPS as reported (no consensus series available) "
-          "&middot; 40-week MA &middot; Log scale &middot; Last price is the 25 November close, after the release")
-C2_COMMENT = ("The share price is up 36% over 12 months while trailing EPS fell 6%: the rally is a re-rating, not an "
-              "earnings story. At 35.7x, the multiple sits 60% above its 22.3x average since November 2023 and close to "
-              "the 38.6x peak of September 2026, and the shares trade 4% above their 40-week average. On the guide "
-              "midpoint, fiscal 2027 EPS of about USD 18.0 leaves the multiple at 35.6x, or 33.4x excluding the pension "
-              "charge. Several analyst notes published after the release say further gains need upward EPS revisions, "
-              "which only a strong order book can deliver.")
-SOURCE_LINE = ("Source: Syz Research, company filings, Yahoo Finance, Deere Q4 2026 release and earnings call of "
+C2_TITLE = "DE: share price vs. consensus earnings and valuation"
+C2_SUB = ("Weekly, Oct 2021 to 25 Nov 2026 &middot; Bloomberg BEst 12m-forward consensus EPS &middot; 40-week MA "
+          "&middot; Log scale &middot; Last price is the 25 November close, after the release, with the first EPS revisions")
+C2_COMMENT = ("The shares are up 38% over 12 months against 21% for consensus 12m-forward EPS: the price has run ahead of "
+              "earnings. Consensus was cut 6% to USD 21.8 on the release day and 7.6% by 27 November, yet the multiple rose "
+              "to 29.4x, 55% above its 19.0x average since 2021 but below the 34.6x peak of February 2026; the shares trade "
+              "4% above their 40-week average. Consensus still sits about 19% above the EPS of roughly USD 18.0 implied by "
+              "the guide midpoint: if it converges at today&rsquo;s price, the multiple rises to 35.6x.")
+SOURCE_LINE = ("Source: Syz Research, Bloomberg, company filings, Yahoo Finance, Deere Q4 2026 release and earnings call of "
                "25 November 2026, analyst research notes of November 2026")

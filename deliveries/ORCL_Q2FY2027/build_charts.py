@@ -13,7 +13,7 @@ PARAMS = {
     # results after the 14 Dec close; document written on 15 Dec before the session -> after-hours move (FT)
     "reaction_pct": 5.0, "reaction_date": "14 December 2026 (after hours)", "market_pct": None,
     # Chart 1: surprise vs. consensus; operating margin in points (bp label); capex sign inverted (negative = worse)
-    "c1": [("Revenue", 0.037), ("EPS", 0.033), ("Operating margin", None),
+    "c1": [("Revenue", 0.037), ("EPS", 0.077), ("Operating margin", None),
            ("OCI revenue", 10.0 / 9.0 - 1), ("Capex", -(30.8 / 20.2 - 1))],
     "gm_pts": 42.3 - 40.4,
 }

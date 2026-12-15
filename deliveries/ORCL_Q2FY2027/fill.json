@@ -39,7 +39,7 @@
   {
    "label": "EPS (adjusted)",
    "value": "USD 2.04",
-   "sub": "+3.3% vs. consensus",
+   "sub": "+7.7% vs. consensus",
    "sign": "pos"
   },
   {
@@ -56,14 +56,14 @@
   }
  ],
  "H_P1": "The quarter de-risks delivery, not funding",
- "P1_PARAGRAPH": "Revenue beat consensus by 3.7% and EPS by 3.3%, and the shares rose about 5% after hours on 14 December before paring gains, after a 68% fall from the September 2025 peak. The quarter de-risks delivery: Abilene is complete and most capacity came online six weeks early. It does not yet de-risk cash, with free cash flow at minus USD 24.4bn.",
+ "P1_PARAGRAPH": "Revenue beat consensus by 3.7% and EPS by 7.7%, and the shares rose about 5% after hours on 14 December before paring gains, after a 68% fall from the September 2025 peak. The quarter de-risks delivery: Abilene is complete and most capacity came online six weeks early. It does not yet de-risk cash, with free cash flow at minus USD 24.4bn.",
  "C1_TITLE": "ORCL: Q2 FY2027 results vs. consensus",
  "C1_SUB": "Surprise vs. consensus, % · operating margin in points, labelled in bp · capex inverted (negative = above consensus) · OCI vs. about USD 9bn expected",
  "C1_IMG": "/home/claude/orcl/c1_crop.png",
  "C1_ASPECT": 0.312,
  "W1": 66,
  "C1_COMMENT": "Every line of the income statement beat, led by infrastructure revenue of USD 10.0bn, about 11% above expectations, and a 42.3% adjusted operating margin. The miss is cash: capex of USD 30.8bn exceeded consensus by about USD 10.6bn as Abilene spending was pulled forward, which management says leaves Q3 and Q4 lighter.",
- "BASE_CASE": "The case remains constructive and the risk/reward skewed to the upside, but the stock now trades as a credit story as much as a growth story. We underwrite FY2027 revenue above USD 90bn and EPS of at least USD 8.10, with free cash flow near minus USD 5bn in the second half and positive from the second half of FY2028. At 10.1x forward earnings, the market prices funding and execution risk, not demand. The next test is the Q3 report on 11 March 2027.",
+ "BASE_CASE": "According to analysts, the case remains constructive, but the stock now trades as a credit story as much as a growth story. We underwrite FY2027 revenue above USD 90bn and EPS of at least USD 8.10, with free cash flow near minus USD 5bn in the second half and positive from the second half of FY2028. At 10.1x forward earnings, the market prices funding and execution risk, not demand. The next test is the Q3 report on 11 March 2027.",
  "UPSIDE_HEAD": "What would strengthen our view",
  "DOWNSIDE_HEAD": "What would change our view",
  "UPSIDE": "Shackelford delivering Vera Rubin capacity from January on schedule; second-half free cash flow at or better than minus USD 5bn; final permits in Wisconsin and New Mexico.",

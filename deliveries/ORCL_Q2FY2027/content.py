@@ -20,13 +20,13 @@ TAKEAWAYS = [
 
 KPIS = [
     ("Revenue", "USD 22.1bn", "+3.7% vs. consensus", "pos"),
-    ("EPS (adjusted)", "USD 2.04", "+3.3% vs. consensus", "pos"),
+    ("EPS (adjusted)", "USD 2.04", "+7.7% vs. consensus", "pos"),
     ("OCI revenue", "USD 10.0bn", "About +11% vs. expected", "pos"),
     ("Capex", "USD 30.8bn", "About +50% vs. consensus", "neg"),
 ]
 
 H_P1 = "The quarter de-risks delivery, not funding"
-P1_PARAGRAPH = ("Revenue beat consensus by 3.7% and EPS by 3.3%, and the shares rose about 5% after hours on 14 December "
+P1_PARAGRAPH = ("Revenue beat consensus by 3.7% and EPS by 7.7%, and the shares rose about 5% after hours on 14 December "
                 "before paring gains, after a 68% fall from the September 2025 peak. The quarter de-risks delivery: "
                 "Abilene is complete and most capacity came online six weeks early. It does not yet de-risk cash, with "
                 "free cash flow at minus USD 24.4bn.")
@@ -39,7 +39,7 @@ C1_COMMENT = ("Every line of the income statement beat, led by infrastructure re
               "consensus by about USD 10.6bn as Abilene spending was pulled forward, which management says leaves Q3 and "
               "Q4 lighter.")
 
-BASE_CASE = ("The case remains constructive and the risk/reward skewed to the upside, but the stock now trades as a "
+BASE_CASE = ("According to analysts, the case remains constructive, but the stock now trades as a "
              "credit story as much as a growth story. We underwrite FY2027 revenue above USD 90bn and EPS of at least "
              "USD 8.10, with free cash flow near minus USD 5bn in the second half and positive from the second half of "
              "FY2028. At 10.1x forward earnings, the market prices funding and execution risk, not demand. The next "

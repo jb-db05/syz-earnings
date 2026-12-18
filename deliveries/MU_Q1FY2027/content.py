@@ -4,8 +4,9 @@ DOC_TYPE = "Earnings update"
 DATE = "18 December 2026"
 TITLE = "Micron Q1 FY2027: sold out for 2027, priced for a peak"
 
-QUOTE = ""          # no verified transcript quote of 20-35 words available: block omitted
-QUOTE_WHO = ""
+QUOTE = ("We see &rsquo;27 and &rsquo;28 tighter than even 2026. We do not see when supply catches up with demand "
+         "as we look out in the future.")
+QUOTE_WHO = "Sanjay Mehrotra, Chairman and CEO, Q1 FY2027 earnings call, 17 December 2026"
 
 COMPANY_INTRO = ("Micron makes memory chips: DRAM, including high-bandwidth memory (HBM) for AI accelerators, and NAND "
                  "flash storage. DRAM was 73% of Q1 FY2027 revenue of USD 63.6bn. Listed on Nasdaq.")
@@ -85,7 +86,7 @@ C2_COMMENT = ("Earnings have outrun the price: 12m-forward EPS rose almost ninef
               "below the June high and 6% above the 40-week average of USD 814. The short window, which includes "
               "the loss-recovery multiples of 2022 to 2024, flatters the average, but the discount shows investors pricing peak earnings.")
 
-SOURCE_LINE = ("Source: Syz Research, Bloomberg, company filings, Micron Q1 FY2027 results and earnings call of "
+SOURCE_LINE = ("Source: Syz Research, Bloomberg, company filings, Micron Q1 FY2027 earnings call transcript of "
                "17 December 2026, analyst research notes of 17 to 18 December 2026")
 
 W1, W2 = 74, 94            # PDF chart widths, % of text width

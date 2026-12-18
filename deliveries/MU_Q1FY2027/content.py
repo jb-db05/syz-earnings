@@ -25,9 +25,9 @@ KPIS = [
 ]
 
 H_P1 = "Visibility extends, the market still prices a peak"
-P1_PARAGRAPH = ("Revenue beat consensus by 2.3% and EPS by 4.0%, after the shares had risen 7.2% on 17 December and "
-                "16% over the three sessions into the release; the post-release move was not available at the time "
-                "of writing. The quarter extends visibility: HBM is sold out for 2027, customer deposits reach "
+P1_PARAGRAPH = ("Revenue beat consensus by 2.3% and EPS by 4.0%, after the shares had risen 7.1% on 17 December and "
+                "16% over three sessions into the release; the US session of 18 December had not opened at the "
+                "time of writing. The quarter extends visibility: HBM is sold out for 2027, customer deposits reach "
                 "USD 41bn and remaining performance obligations rose USD 22bn to USD 172bn.")
 
 C1_TITLE = "MU: Q1 FY2027 results and Q2 guide vs. consensus"
@@ -59,9 +59,9 @@ A1_PARAGRAPHS = [
      "sampling and the next generation is being co-developed with NVIDIA. Management sizes the HBM market at about "
      "USD 200bn and targets a share above 20% within about eight quarters. The wafer trade ratio for HBM rises from "
      "about 3:1 to above 5:1, tightening conventional DRAM supply."),
-    ("Surprise and reaction cannot yet be paired: the shares rose 7.2% on 17 December, before the after-close "
-     "release, and 16% over three sessions, so part of the beat was anticipated. The post-release move was not "
-     "available at the time of writing. The confirmed strengths are contractual: more than 80% of FY2027 DRAM and "
+    ("Surprise and reaction cannot yet be paired: the shares rose 7.1% on 17 December, before the after-close "
+     "release, and 16% over three sessions, so part of the beat was anticipated. The US session of 18 December "
+     "had not opened at the time of writing. The confirmed strengths are contractual: more than 80% of FY2027 DRAM and "
      "NAND volume is committed, customer deposits total USD 41bn and take-or-pay agreements rose to 29 from 26. The "
      "most likely reading, in our view, is that the debate shifts from demand to how long memory pricing holds through 2028."),
 ]
